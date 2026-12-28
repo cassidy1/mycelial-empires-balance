@@ -1,0 +1,12 @@
+# Looks for mistakes each time balance.json changes. GitHub emails you when it finds one.
+name: Check the numbers
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7
+      - run: node check.js

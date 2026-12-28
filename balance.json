@@ -1,0 +1,201 @@
+{
+  "about": "Every number here can change without an app update. Times are in seconds. A number outside one fifth to five times the app's own is ignored.",
+  "format": 1,
+  "release": 1,
+  "note": "First version",
+
+  "start": { "biomass": 220, "moisture": 30 },
+
+  "difficulty": {
+    "Gentle": { "computerIncome": 0.36, "firstAttack": 420, "attackEvery": 165, "armySize": 8, "upgradeDelay": 2.4, "missionEnemies": 0.6, "firstAttackSize": 6, "damageToPlayer": 0.5 },
+    "Balanced": { "computerIncome": 1, "firstAttack": 190, "attackEvery": 85, "armySize": 40, "upgradeDelay": 1, "missionEnemies": 1 },
+    "Fierce": { "computerIncome": 1.35, "firstAttack": 140, "attackEvery": 65, "armySize": 56, "upgradeDelay": 0.85, "missionEnemies": 1.35 }
+  },
+
+  "coreUpgrades": {
+    "tier2": { "biomass": 160, "moisture": 60, "time": 30 },
+    "tier3": { "biomass": 300, "moisture": 140, "time": 45 }
+  },
+
+  "pact": {
+    "name": "Mycorrhizal Pact",
+    "units": {
+      "worker": { "name": "Mycelial Worker", "health": 60, "damage": 4, "attackEvery": 1.2, "speed": 92, "biomass": 50, "moisture": 0, "capacity": 1, "time": 10 },
+      "guard": { "name": "Tendril Guard", "health": 200, "damage": 13, "attackEvery": 1.15, "speed": 86, "biomass": 80, "moisture": 0, "capacity": 2, "time": 13 },
+      "archer": { "name": "Spore Archer", "health": 94, "damage": 12, "attackEvery": 1.25, "range": 195, "speed": 90, "biomass": 70, "moisture": 20, "capacity": 2, "time": 14 },
+      "barrier": { "name": "Root Barrier", "health": 560, "damage": 9, "attackEvery": 1.4, "speed": 30, "biomass": 90, "moisture": 20, "capacity": 2, "time": 15 },
+      "beast": { "name": "Symbiotic Beast", "health": 305, "damage": 23, "attackEvery": 1.5, "speed": 104, "biomass": 130, "moisture": 45, "capacity": 3, "time": 20 },
+      "elder": { "name": "Elder Fruiting Body", "health": 680, "damage": 30, "attackEvery": 1.9, "speed": 64, "biomass": 260, "moisture": 110, "capacity": 5, "time": 30 },
+      "warden": { "name": "Rootwarden", "health": 650, "damage": 26, "attackEvery": 1.35, "speed": 92, "biomass": 220, "moisture": 80, "capacity": 4, "time": 20 },
+      "weaver": { "name": "Sporeweaver", "health": 480, "damage": 22, "attackEvery": 1.4, "range": 190, "speed": 90, "biomass": 220, "moisture": 80, "capacity": 4, "time": 20 },
+      "tender": { "name": "Dew Tender", "health": 118, "damage": 8, "attackEvery": 1.5, "range": 150, "speed": 90, "biomass": 85, "moisture": 35, "capacity": 2, "time": 15 },
+      "knight": { "name": "Briar Knight", "health": 400, "damage": 29, "attackEvery": 1.45, "speed": 82, "biomass": 165, "moisture": 55, "capacity": 4, "time": 22 }
+    },
+    "buildings": {
+      "nexus": { "name": "Root Nexus", "health": 7980, "damage": 22, "attackEvery": 1.1, "range": 240 },
+      "grove": { "name": "Spore Grove", "health": 1420, "biomass": 150, "moisture": 0, "time": 24 },
+      "chamber": { "name": "Symbiosis Chamber", "health": 1280, "biomass": 170, "moisture": 50, "time": 26 },
+      "well": { "name": "Moisture Well", "health": 570, "biomass": 75, "moisture": 0, "time": 14 },
+      "node": { "name": "Network Node", "health": 510, "biomass": 60, "moisture": 0, "time": 11 },
+      "tower": { "name": "Root Tower", "health": 840, "damage": 17, "attackEvery": 1, "range": 235, "biomass": 100, "moisture": 25, "time": 16 },
+      "grandgrove": { "name": "Grand Grove", "health": 1720, "biomass": 90, "moisture": 30, "time": 22 },
+      "eldergrove": { "name": "Elder Grove", "health": 2020, "biomass": 140, "moisture": 60, "time": 30 },
+      "thornspire": { "name": "Thornspire", "health": 960, "damage": 37, "attackEvery": 1.3, "range": 320, "biomass": 90, "moisture": 40, "time": 18 },
+      "snare": { "name": "Briar Snare", "health": 1260, "damage": 13, "attackEvery": 1.15, "range": 235, "biomass": 90, "moisture": 40, "time": 18 },
+      "hub": { "name": "Network Hub", "health": 770, "biomass": 80, "moisture": 25, "time": 16 },
+      "deepwell": { "name": "Deep Well", "health": 770, "biomass": 90, "moisture": 0, "time": 16 }
+    },
+    "upgrades": {
+      "hyphae": { "name": "Thicker Hyphae", "biomass": 150, "moisture": 70, "time": 32 },
+      "flow": { "name": "Accelerated Flow", "biomass": 120, "moisture": 60, "time": 28 },
+      "vital": { "name": "Shared Vitality", "biomass": 140, "moisture": 90, "time": 32 }
+    },
+    "abilities": {
+      "grasp": { "name": "Root Grasp", "recharge": 14 },
+      "armor": { "name": "Living Armor", "recharge": 16 },
+      "pulse": { "name": "Pulse of Renewal", "recharge": 20 },
+      "surge": { "name": "Nutrient Surge", "recharge": 20 },
+      "veil": { "name": "Spore Veil", "recharge": 18 },
+      "link": { "name": "Symbiotic Bond", "recharge": 15 }
+    }
+  },
+
+  "host": {
+    "name": "Cordyceps Host",
+    "units": {
+      "eworker": { "name": "Infected Worker", "health": 55, "damage": 4, "attackEvery": 1.2, "speed": 92, "biomass": 50, "moisture": 0, "capacity": 1, "time": 10 },
+      "drone": { "name": "Cordyceps Drone", "health": 233, "damage": 17.3, "attackEvery": 1, "speed": 98, "biomass": 70, "moisture": 0, "capacity": 2, "time": 12 },
+      "caster": { "name": "Spore Caster", "health": 108, "damage": 16.5, "attackEvery": 1.45, "range": 185, "speed": 84, "biomass": 75, "moisture": 20, "capacity": 2, "time": 14 },
+      "puppet": { "name": "Puppet Soldier", "health": 340, "damage": 24, "attackEvery": 1.2, "speed": 92, "biomass": 88, "moisture": 40, "capacity": 3, "time": 17 },
+      "behemoth": { "name": "Host Behemoth", "health": 610, "damage": 37, "attackEvery": 1.8, "speed": 70, "biomass": 150, "moisture": 75, "capacity": 4, "time": 24 },
+      "mindspore": { "name": "Mindspore", "health": 80, "damage": 7, "attackEvery": 1.6, "range": 190, "speed": 104, "biomass": 60, "moisture": 45, "capacity": 2, "time": 15 },
+      "binder": { "name": "Hostbinder", "health": 620, "damage": 24, "attackEvery": 1.5, "range": 150, "speed": 90, "biomass": 220, "moisture": 80, "capacity": 4, "time": 20 },
+      "assassin": { "name": "Spore Assassin", "health": 460, "damage": 30, "attackEvery": 1.05, "speed": 116, "biomass": 220, "moisture": 80, "capacity": 4, "time": 20 },
+      "leaper": { "name": "Husk Leaper", "health": 188, "damage": 18.5, "attackEvery": 1, "speed": 116, "biomass": 80, "moisture": 35, "capacity": 2, "time": 13 },
+      "carrier": { "name": "Brood Carrier", "health": 360, "damage": 11, "attackEvery": 1.7, "range": 180, "speed": 66, "biomass": 120, "moisture": 70, "capacity": 4, "time": 21 },
+      "husk": { "name": "Huskling", "health": 66, "damage": 8.5, "attackEvery": 0.95, "speed": 124 }
+    },
+    "buildings": {
+      "core": { "name": "Infection Core", "health": 7980, "damage": 22, "attackEvery": 1.1, "range": 240 },
+      "brood": { "name": "Brood Chamber", "health": 1420, "biomass": 140, "moisture": 0, "time": 22 },
+      "lab": { "name": "Control Lab", "health": 1220, "biomass": 160, "moisture": 50, "time": 25 },
+      "ewell": { "name": "Fluid Tap", "health": 570, "biomass": 75, "moisture": 0, "time": 14 },
+      "sac": { "name": "Spore Sac", "health": 490, "biomass": 60, "moisture": 0, "time": 11 },
+      "pit": { "name": "Infection Pit", "health": 970, "damage": 15, "attackEvery": 1.1, "range": 225, "biomass": 100, "moisture": 25, "time": 16 },
+      "pen": { "name": "Host Pen", "health": 860, "biomass": 110, "moisture": 40, "time": 20 },
+      "brooddome": { "name": "Brood Dome", "health": 1720, "biomass": 75, "moisture": 25, "time": 20 },
+      "broodhive": { "name": "Brood Hive", "health": 2020, "biomass": 115, "moisture": 50, "time": 26 },
+      "maw": { "name": "Devouring Maw", "health": 1270, "damage": 25, "attackEvery": 1.15, "range": 230, "biomass": 90, "moisture": 40, "time": 18 },
+      "mindstalk": { "name": "Mind Stalk", "health": 1090, "damage": 13, "attackEvery": 0.9, "range": 295, "biomass": 90, "moisture": 40, "time": 18 },
+      "gutsac": { "name": "Swollen Sac", "health": 710, "biomass": 80, "moisture": 0, "time": 16 },
+      "artery": { "name": "Artery Tap", "health": 770, "biomass": 90, "moisture": 0, "time": 16 }
+    },
+    "upgrades": {
+      "virulent": { "name": "Virulent Spores", "biomass": 140, "moisture": 80, "time": 32 },
+      "puppetry": { "name": "Puppet Resilience", "biomass": 130, "moisture": 70, "time": 30 },
+      "colonize": { "name": "Rapid Colonization", "biomass": 110, "moisture": 50, "time": 26 }
+    },
+    "abilities": {
+      "dominate": { "name": "Dominate", "recharge": 24 },
+      "leash": { "name": "Spore Leash", "recharge": 13 },
+      "psurge": { "name": "Parasitic Surge", "recharge": 18 },
+      "ambush": { "name": "Ambush", "recharge": 12 },
+      "toxin": { "name": "Toxin Burst", "recharge": 15 },
+      "fade": { "name": "Fade", "recharge": 20 }
+    }
+  },
+
+  "bloom": {
+    "name": "Spore Bloom",
+    "units": {
+      "bworker": { "name": "Bloom Worker", "health": 42, "damage": 3, "attackEvery": 1.2, "speed": 98, "biomass": 45, "moisture": 0, "capacity": 1, "time": 8.5 },
+      "sporeling": { "name": "Sporeling Swarm", "health": 44, "damage": 5.7, "attackEvery": 0.95, "speed": 114, "biomass": 84, "moisture": 0, "capacity": 1, "time": 13 },
+      "cloudc": { "name": "Cloud Caster", "health": 98, "damage": 11.5, "cloudDamage": 5.5, "attackEvery": 1.7, "range": 180, "speed": 86, "biomass": 80, "moisture": 25, "capacity": 2, "time": 14 },
+      "pod": { "name": "Burst Pod", "health": 70, "explosion": 74, "speed": 122, "biomass": 50, "moisture": 20, "capacity": 2, "time": 11 },
+      "carpet": { "name": "Mycelial Carpet", "health": 290, "damage": 13, "attackEvery": 1.3, "speed": 62, "biomass": 110, "moisture": 35, "capacity": 3, "time": 18 },
+      "mature": { "name": "Mature Bloom", "health": 385, "damage": 24, "explosion": 72, "attackEvery": 1.35, "speed": 84, "biomass": 130, "moisture": 45, "capacity": 3, "time": 19 },
+      "matriarch": { "name": "Bloom Matriarch", "health": 560, "damage": 22, "attackEvery": 1.4, "range": 170, "speed": 90, "biomass": 220, "moisture": 80, "capacity": 4, "time": 20 },
+      "detonator": { "name": "Detonator", "health": 580, "damage": 30, "attackEvery": 1.3, "speed": 98, "biomass": 220, "moisture": 80, "capacity": 4, "time": 20 },
+      "drifter": { "name": "Puff Drifter", "health": 124, "damage": 11, "cloudDamage": 6, "attackEvery": 1.8, "range": 95, "speed": 106, "biomass": 85, "moisture": 30, "capacity": 2, "time": 14 },
+      "mortar": { "name": "Seed Mortar", "health": 175, "damage": 34, "attackEvery": 2.6, "range": 270, "speed": 74, "biomass": 115, "moisture": 55, "capacity": 3, "time": 19 }
+    },
+    "buildings": {
+      "bcore": { "name": "Bloom Core", "health": 7600, "damage": 22, "attackEvery": 1.1, "range": 240 },
+      "patch": { "name": "Fruiting Patch", "health": 1150, "biomass": 120, "moisture": 0, "time": 19 },
+      "cchamber": { "name": "Cloud Chamber", "health": 1080, "biomass": 150, "moisture": 45, "time": 23 },
+      "basin": { "name": "Dew Basin", "health": 510, "biomass": 70, "moisture": 0, "time": 12 },
+      "bres": { "name": "Spore Reservoir", "health": 460, "biomass": 60, "moisture": 0, "time": 10 },
+      "btower": { "name": "Bloom Tower", "health": 760, "cloudDamage": 13, "attackEvery": 2.2, "range": 215, "biomass": 90, "moisture": 25, "time": 14 },
+      "yard": { "name": "Detonation Yard", "health": 860, "biomass": 110, "moisture": 40, "time": 20 },
+      "lushpatch": { "name": "Lush Patch", "health": 1410, "biomass": 80, "moisture": 30, "time": 20 },
+      "crownpatch": { "name": "Crown Patch", "health": 1670, "biomass": 130, "moisture": 55, "time": 28 },
+      "cloudspire": { "name": "Cloudspire", "health": 960, "cloudDamage": 17, "attackEvery": 2.2, "range": 255, "biomass": 85, "moisture": 40, "time": 17 },
+      "burster": { "name": "Burst Tower", "health": 960, "damage": 38, "attackEvery": 1.75, "range": 245, "biomass": 85, "moisture": 40, "time": 17 },
+      "greatres": { "name": "Great Reservoir", "health": 680, "biomass": 80, "moisture": 25, "time": 15 },
+      "dewgarden": { "name": "Dew Garden", "health": 690, "biomass": 85, "moisture": 0, "time": 15 }
+    },
+    "upgrades": {
+      "prolific": { "name": "Prolific Spores", "biomass": 130, "moisture": 60, "time": 28 },
+      "dense": { "name": "Dense Clouds", "biomass": 140, "moisture": 80, "time": 32 },
+      "rapid": { "name": "Rapid Growth", "biomass": 150, "moisture": 70, "time": 30 }
+    },
+    "abilities": {
+      "fruit": { "name": "Rapid Fruiting", "recharge": 30 },
+      "cburst": { "name": "Cloud Burst", "recharge": 16 },
+      "rally": { "name": "Rally Spores", "recharge": 20 },
+      "mines": { "name": "Spore Mines", "recharge": 14 },
+      "chain": { "name": "Chain Reaction", "recharge": 16 },
+      "selfd": { "name": "Self-Detonate", "recharge": 5 }
+    }
+  },
+
+  "foundry": {
+    "name": "Bracket Foundry",
+    "units": {
+      "fworker": { "name": "Foundry Worker", "health": 80, "damage": 5, "attackEvery": 1.2, "speed": 88, "biomass": 55, "moisture": 0, "capacity": 1, "time": 11 },
+      "infantry": { "name": "Bracket Infantry", "health": 176, "damage": 11.3, "attackEvery": 1.2, "speed": 78, "biomass": 100, "moisture": 0, "capacity": 2, "time": 15.5 },
+      "cannon": { "name": "Spore Cannon", "health": 110, "damage": 19.5, "attackEvery": 2.3, "range": 235, "speed": 68, "biomass": 120, "moisture": 40, "capacity": 3, "time": 18 },
+      "walker": { "name": "Armored Walker", "health": 435, "damage": 26, "attackEvery": 1.5, "speed": 74, "biomass": 175, "moisture": 55, "capacity": 4, "time": 22 },
+      "siege": { "name": "Siege Fruiting Body", "health": 360, "damage": 42, "attackEvery": 2.8, "range": 290, "speed": 52, "biomass": 200, "moisture": 85, "capacity": 5, "time": 26 },
+      "guardian": { "name": "Tempered Guardian", "health": 630, "damage": 36, "attackEvery": 1.5, "speed": 76, "biomass": 270, "moisture": 120, "capacity": 5, "time": 30 },
+      "keeper": { "name": "Forge Keeper", "health": 640, "damage": 25, "attackEvery": 1.4, "speed": 86, "biomass": 220, "moisture": 80, "capacity": 4, "time": 20 },
+      "engine": { "name": "Living Siege Engine", "health": 780, "damage": 35, "attackEvery": 2.2, "range": 225, "speed": 62, "biomass": 240, "moisture": 90, "capacity": 5, "time": 22 },
+      "runner": { "name": "Cog Runner", "health": 148, "damage": 14, "attackEvery": 0.9, "speed": 126, "biomass": 95, "moisture": 15, "capacity": 2, "time": 13 },
+      "emberwright": { "name": "Emberwright", "health": 285, "damage": 14, "attackEvery": 1, "range": 82, "speed": 76, "biomass": 155, "moisture": 60, "capacity": 3, "time": 20 }
+    },
+    "buildings": {
+      "fcore": { "name": "Foundry Core", "health": 8930, "damage": 22, "attackEvery": 1.1, "range": 240 },
+      "hall": { "name": "Assembly Hall", "health": 1690, "biomass": 160, "moisture": 0, "time": 26 },
+      "forge": { "name": "Tempering Forge", "health": 1550, "biomass": 180, "moisture": 55, "time": 28 },
+      "fres": { "name": "Moisture Reservoir", "health": 700, "biomass": 80, "moisture": 0, "time": 15 },
+      "fnode": { "name": "Efficiency Node", "health": 620, "biomass": 70, "moisture": 0, "time": 12 },
+      "bastion": { "name": "Bracket Bastion", "health": 1200, "damage": 26, "attackEvery": 1.3, "range": 240, "biomass": 140, "moisture": 35, "time": 20 },
+      "steamhall": { "name": "Steam Hall", "health": 2010, "biomass": 95, "moisture": 30, "time": 24 },
+      "masterhall": { "name": "Master Hall", "health": 2330, "biomass": 150, "moisture": 60, "time": 32 },
+      "siegebastion": { "name": "Siege Bastion", "health": 1360, "damage": 50, "attackEvery": 2.2, "range": 345, "biomass": 110, "moisture": 50, "time": 22 },
+      "bulwark": { "name": "Tempering Bulwark", "health": 1720, "damage": 26, "attackEvery": 1.3, "range": 240, "biomass": 110, "moisture": 50, "time": 22 },
+      "grandnode": { "name": "Grand Node", "health": 880, "biomass": 90, "moisture": 25, "time": 17 },
+      "pumpres": { "name": "Pump House", "health": 920, "biomass": 95, "moisture": 0, "time": 17 }
+    },
+    "upgrades": {
+      "brackets": { "name": "Hardened Brackets", "biomass": 160, "moisture": 80, "time": 34 },
+      "precision": { "name": "Precision Cultivation", "biomass": 140, "moisture": 80, "time": 32 },
+      "foundations": { "name": "Reinforced Foundations", "biomass": 130, "moisture": 60, "time": 30 }
+    },
+    "abilities": {
+      "temper": { "name": "Temper", "recharge": 18 },
+      "output": { "name": "Efficient Output", "recharge": 30 },
+      "shell": { "name": "Reinforced Shell", "recharge": 20 },
+      "barrage": { "name": "Barrage", "recharge": 18 },
+      "anchor": { "name": "Anchor", "recharge": 20 },
+      "breach": { "name": "Structural Breach", "recharge": 16 }
+    }
+  },
+
+  "wild": {
+    "units": {
+      "beetle": { "name": "Mold Beetle", "health": 150, "damage": 9, "attackEvery": 1.3, "speed": 78 },
+      "bull": { "name": "Elder Mold Beetle", "health": 480, "damage": 22, "attackEvery": 1.6, "speed": 66 }
+    }
+  }
+}
